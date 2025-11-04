@@ -1,0 +1,11 @@
+{
+  "name": "typescript-tutorial",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc -w",
+    "dev": "nodemon dist/app.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
